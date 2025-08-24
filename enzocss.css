@@ -1,0 +1,55 @@
+/* =======================================
+   EnzoCSS v1.0
+   Seu framework CSS utilitário autoral 🚀
+   ======================================= */
+
+/* ---------- TIPOGRAFIA ---------- */
+.txt-grande {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.txt-medio {
+  font-size: 1.2rem;
+}
+
+.txt-pequeno {
+  font-size: 0.8rem;
+}
+
+/* ---------- ESPAÇAMENTO ---------- */
+.pad-1 { padding: 0.25rem; }
+.pad-2 { padding: 0.5rem; }
+.pad-3 { padding: 1rem; }
+.pad-4 { padding: 2rem; }
+
+.mar-1 { margin: 0.25rem; }
+.mar-2 { margin: 0.5rem; }
+.mar-3 { margin: 1rem; }
+.mar-4 { margin: 2rem; }
+
+/* ---------- CORES ---------- */
+:root {
+  --azul: #007BFF;
+  --vermelho: #FF3333;
+  --verde: #28a745;
+  --preto: #000000;
+  --cinza: #f4f4f4;
+}
+
+.bg-azul { background-color: var(--azul); color: white; }
+.bg-vermelho { background-color: var(--vermelho); color: white; }
+.bg-verde { background-color: var(--verde); color: white; }
+.bg-preto { background-color: var(--preto); color: white; }
+.bg-cinza { background-color: var(--cinza); }
+
+.txt-azul { color: var(--azul); }
+.txt-vermelho { color: var(--vermelho); }
+.txt-verde { color: var(--verde); }
+.txt-preto { color: var(--preto); }
+.txt-cinza { color: var(--cinza); }
+
+/* ---------- BORDAS ---------- */
+.borda { border: 1px solid #ccc; }
+.borda-arred { border-radius: 8px; }
+.borda-redonda { border-radius: 50%; }
